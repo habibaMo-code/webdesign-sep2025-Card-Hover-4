@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(235, 232, 232);
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+
+}
+
+.d-flex {
+    display: flex;
+    justify-content:space-between;
+
+}
+
+.pt {
+    padding-top: 64%;
+}
+
+.card {
+    width: 30%;
+    position: relative;
+    text-align: center;
+}
+
+.Images {
+    width: 71%;
+    height: 338px;
+    position: absolute;
+    left: 18%;
+    top: 136px;
+    z-index: 3;
+
+}
+
+.subCard {
+    position: absolute;
+    left: 18%;
+    top: 136px;
+    background-color: white;
+    box-shadow: 0 0 2px white;
+    width: 71%;
+    height: 338px;
+    z-index: 1;
+    opacity: 0;
+    transition: 1s;
+
+}
+
+.card:hover {
+    transform: translate(-50px, -50px);
+    transition: 1s;
+
+}
+
+.card:hover .subCard {
+    opacity: 1;
+    transform: translate(80px, 80px);
+
+}
+
+/*Second card*/
+.card2 {
+    width: 30%;
+    position: relative;
+    text-align: center;
+}
+
+.Images2 {
+    width: 71%;
+    height: 338px;
+    position: absolute;
+    left: 34%;
+    top: 136px;
+    z-index: 3;
+
+}
+
+.subCard2 {
+    position: absolute;
+    left: 34%;
+    top: 136px;
+    background-color: white;
+    box-shadow: 0 0 2px white;
+    width: 71%;
+    height: 338px;
+    z-index: 1;
+    opacity: 0;
+    transition: 1s;
+
+}
+
+.card2:hover {
+    transform: translate(-50px, -50px);
+    transition: 1s;
+
+}
+
+.card2:hover .subCard2 {
+    opacity: 1;
+    transform: translate(80px, 80px);
+
+}
+
+/*Third card*/
+.card3 {
+    width: 30%;
+    position: relative;
+    text-align: center;
+}
+
+.Images3 {
+    width: 71%;
+    height: 338px;
+    position: absolute;
+    left: 34%;
+    top: 136px;
+    z-index: 3;
+
+}
+
+.subCard3 {
+    position: absolute;
+    left: 34%;
+    top: 136px;
+    background-color: white;
+    box-shadow: 0 0 2px white;
+    width: 71%;
+    height: 338px;
+    z-index: 1;
+    opacity: 0;
+    transition: 1s;
+
+}
+
+.card3:hover {
+    transform: translate(-50px, -50px);
+    transition: 1s;
+
+}
+
+.card3:hover .subCard3 {
+    opacity: 1;
+    transform: translate(80px, 80px);
+
+}
